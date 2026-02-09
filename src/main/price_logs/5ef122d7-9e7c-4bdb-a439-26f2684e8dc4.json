@@ -1,0 +1,372 @@
+{
+  "expires" : {
+    "date" : "2026-02-09 23:59:59.000000",
+    "timezone" : "Z",
+    "timezone_type" : 2
+  },
+  "id" : "5ef122d7-9e7c-4bdb-a439-26f2684e8dc4",
+  "routes" : [ {
+    "distance" : 60,
+    "from" : {
+      "id" : "44d9ca82-af00-4716-af87-660c115daeff",
+      "name" : "Tartu"
+    },
+    "id" : "f941a3b2-1d3f-48d8-94e9-b99760234d8a",
+    "schedule" : [ {
+      "company" : {
+        "id" : "ae79abff-569d-4aaf-bfba-9c0a6617fd74",
+        "state" : "Lax Express"
+      },
+      "end" : {
+        "date" : "2026-02-09 03:23:29.408858",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "08c1079d-0613-4dce-9352-27055c0fa609",
+      "price" : 4.32,
+      "start" : {
+        "date" : "2026-02-09 00:09:29.408858",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    }, {
+      "company" : {
+        "id" : "ae79abff-569d-4aaf-bfba-9c0a6617fd74",
+        "state" : "Lax Express"
+      },
+      "end" : {
+        "date" : "2026-02-09 03:01:29.408868",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "114032ee-eabe-44b3-96ef-4d89499d57d9",
+      "price" : 4.32,
+      "start" : {
+        "date" : "2026-02-09 00:44:29.408868",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    } ],
+    "to" : {
+      "id" : "00bb3791-802d-499e-8e45-6b2119c9c43f",
+      "name" : "Viljandi"
+    }
+  }, {
+    "distance" : 310,
+    "from" : {
+      "id" : "68a3f53e-6c81-401e-9b33-b4a490a8a94d",
+      "name" : "Kärdla"
+    },
+    "id" : "f6938019-7b9a-40be-86f7-f0ca0a6c59d8",
+    "schedule" : [ {
+      "company" : {
+        "id" : "5dd3c029-8eb5-4bfa-9e79-3d6e17662b02",
+        "state" : "NoBus"
+      },
+      "end" : {
+        "date" : "2026-02-09 05:47:29.408876",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "3b9d5bcf-eee9-4f5b-89e8-badc603b133e",
+      "price" : 20.46,
+      "start" : {
+        "date" : "2026-02-09 02:03:29.408876",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    }, {
+      "company" : {
+        "id" : "ae79abff-569d-4aaf-bfba-9c0a6617fd74",
+        "state" : "Lax Express"
+      },
+      "end" : {
+        "date" : "2026-02-09 03:07:29.408879",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "815b1fa5-d705-449f-a31c-721eb92d4e8a",
+      "price" : 22.32,
+      "start" : {
+        "date" : "2026-02-09 02:07:29.408879",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    } ],
+    "to" : {
+      "id" : "d111ded7-9b46-4b2d-902d-13807b3fd0e3",
+      "name" : "Rapla"
+    }
+  }, {
+    "distance" : 130,
+    "from" : {
+      "id" : "3fed4261-5d75-4151-b751-94962bdeae20",
+      "name" : "Viljandi"
+    },
+    "id" : "429add44-3949-4a9d-8837-068b2d268c9b",
+    "schedule" : [ {
+      "company" : {
+        "id" : "ae79abff-569d-4aaf-bfba-9c0a6617fd74",
+        "state" : "Lax Express"
+      },
+      "end" : {
+        "date" : "2026-02-09 05:19:29.408884",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "f0325aef-c6ba-41a5-a4cb-4c5c69e5769e",
+      "price" : 9.36,
+      "start" : {
+        "date" : "2026-02-09 02:58:29.408884",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    } ],
+    "to" : {
+      "id" : "c70c7adc-04ca-4338-9c37-1a944d51f69f",
+      "name" : "Rapla"
+    }
+  }, {
+    "distance" : 320,
+    "from" : {
+      "id" : "21e0e253-8197-48bd-bb1a-64acbf99dcfe",
+      "name" : "Rapla"
+    },
+    "id" : "6b962231-709b-461b-a2a6-7ee6ad1e0108",
+    "schedule" : [ {
+      "company" : {
+        "id" : "5dd3c029-8eb5-4bfa-9e79-3d6e17662b02",
+        "state" : "NoBus"
+      },
+      "end" : {
+        "date" : "2026-02-09 04:06:29.408889",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "d88d38d5-a28b-4d09-9c16-53366916f6a7",
+      "price" : 21.12,
+      "start" : {
+        "date" : "2026-02-09 01:00:29.408889",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    }, {
+      "company" : {
+        "id" : "2ca80ef0-d86d-426b-9eba-415bfd08a79d",
+        "state" : "Tiiu Reisid"
+      },
+      "end" : {
+        "date" : "2026-02-09 03:55:29.408891",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "1a0b47c1-ca5f-4d58-8a29-3a06ae7ff372",
+      "price" : 23.36,
+      "start" : {
+        "date" : "2026-02-09 00:54:29.408891",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    } ],
+    "to" : {
+      "id" : "c41a9400-947f-4974-ae75-45e66d799446",
+      "name" : "Kuressaare"
+    }
+  }, {
+    "distance" : 320,
+    "from" : {
+      "id" : "cdad763f-f931-405a-9c49-181cf92a8371",
+      "name" : "Kuressaare"
+    },
+    "id" : "d961eac2-20aa-4077-8098-aa9764582d68",
+    "schedule" : [ {
+      "company" : {
+        "id" : "5dd3c029-8eb5-4bfa-9e79-3d6e17662b02",
+        "state" : "NoBus"
+      },
+      "end" : {
+        "date" : "2026-02-09 05:23:29.408896",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "30f1c7f6-106b-443a-9d01-61e059864d64",
+      "price" : 21.12,
+      "start" : {
+        "date" : "2026-02-09 01:47:29.408896",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    } ],
+    "to" : {
+      "id" : "8a0eb9cc-f89c-41af-91d0-53a1c18f89b8",
+      "name" : "Tartu"
+    }
+  }, {
+    "distance" : 250,
+    "from" : {
+      "id" : "3c6cfacd-3508-480b-819a-fc86d0d88697",
+      "name" : "Rakvere"
+    },
+    "id" : "2572b1d8-215c-455c-9644-4204d75ac985",
+    "schedule" : [ {
+      "company" : {
+        "id" : "ae79abff-569d-4aaf-bfba-9c0a6617fd74",
+        "state" : "Lax Express"
+      },
+      "end" : {
+        "date" : "2026-02-09 03:41:29.408902",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "640b3e65-b8e5-471a-baf7-5106f8c948b3",
+      "price" : 18.0,
+      "start" : {
+        "date" : "2026-02-09 00:20:29.408902",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    }, {
+      "company" : {
+        "id" : "ae79abff-569d-4aaf-bfba-9c0a6617fd74",
+        "state" : "Lax Express"
+      },
+      "end" : {
+        "date" : "2026-02-09 02:53:29.408904",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "848d482d-db66-46a1-a388-1c84b6da8e81",
+      "price" : 18.0,
+      "start" : {
+        "date" : "2026-02-09 01:05:29.408904",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    } ],
+    "to" : {
+      "id" : "9e8e561d-6149-4462-8166-7c25511bbc50",
+      "name" : "Tartu"
+    }
+  }, {
+    "distance" : 370,
+    "from" : {
+      "id" : "a8cead85-1f5d-4f18-a70e-e41ab0186505",
+      "name" : "Viljandi"
+    },
+    "id" : "19f08305-4972-457e-a861-baad85d7c42b",
+    "schedule" : [ {
+      "company" : {
+        "id" : "5dd3c029-8eb5-4bfa-9e79-3d6e17662b02",
+        "state" : "NoBus"
+      },
+      "end" : {
+        "date" : "2026-02-09 02:21:29.408909",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "e9d41921-3c21-4d01-80ae-3fbe5af83f01",
+      "price" : 24.42,
+      "start" : {
+        "date" : "2026-02-09 00:11:29.408909",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    }, {
+      "company" : {
+        "id" : "ae79abff-569d-4aaf-bfba-9c0a6617fd74",
+        "state" : "Lax Express"
+      },
+      "end" : {
+        "date" : "2026-02-09 03:58:29.408912",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "a5cb62af-f997-45cf-9792-3a5ed42cdf7d",
+      "price" : 26.64,
+      "start" : {
+        "date" : "2026-02-09 01:10:29.408912",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    } ],
+    "to" : {
+      "id" : "dc244ceb-a5d7-48e7-861e-e11514e876e0",
+      "name" : "Kärdla"
+    }
+  }, {
+    "distance" : 250,
+    "from" : {
+      "id" : "b1feb85e-2376-4601-a71a-82bb2d1c7cc1",
+      "name" : "Viljandi"
+    },
+    "id" : "4b387131-f146-491f-b027-241ad5aef527",
+    "schedule" : [ {
+      "company" : {
+        "id" : "5dd3c029-8eb5-4bfa-9e79-3d6e17662b02",
+        "state" : "NoBus"
+      },
+      "end" : {
+        "date" : "2026-02-09 04:13:29.408917",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "7cf84fff-635e-4ae5-a73b-3b673a2dee0a",
+      "price" : 16.5,
+      "start" : {
+        "date" : "2026-02-09 00:14:29.408917",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    }, {
+      "company" : {
+        "id" : "ae79abff-569d-4aaf-bfba-9c0a6617fd74",
+        "state" : "Lax Express"
+      },
+      "end" : {
+        "date" : "2026-02-09 03:17:29.408919",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "e085364b-4caf-48d1-ab1d-31bc95886443",
+      "price" : 18.0,
+      "start" : {
+        "date" : "2026-02-09 01:42:29.408919",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    } ],
+    "to" : {
+      "id" : "00a3ac0d-88e2-4dcd-a07e-f065025cd1de",
+      "name" : "Haapsalu"
+    }
+  }, {
+    "distance" : 50,
+    "from" : {
+      "id" : "cf326bfd-bb63-40c2-b834-0dfd501b5cb3",
+      "name" : "Kuressaare"
+    },
+    "id" : "f158e00d-ad1a-470b-a806-a254ffba2e1c",
+    "schedule" : [ {
+      "company" : {
+        "id" : "5dd3c029-8eb5-4bfa-9e79-3d6e17662b02",
+        "state" : "NoBus"
+      },
+      "end" : {
+        "date" : "2026-02-09 02:22:29.408924",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      },
+      "id" : "5edea40f-3962-4d8a-81e5-9f5e44b908f9",
+      "price" : 3.3,
+      "start" : {
+        "date" : "2026-02-09 00:40:29.408924",
+        "timezone" : "Europe/Tallinn",
+        "timezone_type" : 3
+      }
+    } ],
+    "to" : {
+      "id" : "71c9e6dd-7cb7-4b7d-80c2-bd7505d698fd",
+      "name" : "Kärdla"
+    }
+  } ]
+}
